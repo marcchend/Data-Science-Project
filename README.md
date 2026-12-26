@@ -4,6 +4,19 @@ Final project of the **Programming for Data Science** course (ESILV, Prof. Hugo 
 
 We apply the Knowledge Discovery in Databases (KDD) process to a real multidimensional dataset, the worldwide catalogue of significant earthquakes recorded by the USGS between 1965 and 2016, and build four indicators: a grouping query, frequent patterns, a forecast and a spatial clustering. A second dataset, the tectonic plate boundaries of the PB2002 model, is used to interpret them, and an interactive 3D dashboard presents the results.
 
+![3D dashboard: earthquakes and plate boundaries](docs/dashboard.png)
+
+*The interactive dashboard, `Flavigny_dashboard.html`: download it and open it in a browser.*
+
+## Key findings
+
+- 80 % of earthquakes are shallow (under 70 km), and the mean magnitude barely changes with depth.
+- Intermediate and deep earthquakes are 19–25 % more frequent in tropical latitudes than chance would suggest.
+- On the 2007–2016 test period ARIMA has the lowest error, but a simple 5-year mean does better on average over four evaluation periods.
+- DBSCAN finds 15 clusters; 14 are named after a subduction zone.
+
+This is my fork of the [team repository](https://github.com/alexandre-flavigny/Data-Science-Project).
+
 ## Team
 
 | Member | Role |
@@ -60,6 +73,7 @@ Every indicator is explained in a markdown cell of the notebook: how it is compu
 Data-Science-Project/
 ├── README.md
 ├── requirements.txt
+├── docs/                                   # screenshot used in this README
 ├── data/
 │   ├── database.csv                        # USGS earthquake catalogue (Kaggle)
 │   └── plate_boundaries_PB2002_steps.json  # second dataset: plate boundaries
@@ -86,7 +100,7 @@ The notebook includes the team and GitHub link, documented functions, and a fina
 **Locally**
 
 ```bash
-git clone https://github.com/alexandre-flavigny/Data-Science-Project.git
+git clone https://github.com/marcchend/Data-Science-Project.git
 cd Data-Science-Project
 pip install -r requirements.txt
 jupyter notebook notebooks/Flavigny_notebook.ipynb
